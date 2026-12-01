@@ -26,8 +26,8 @@
 
 
 
-### Name:PREMMOHAN.M
-### Register Number:26018354
+### Name:Pradeep.M
+### Register Number:212225220071
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
